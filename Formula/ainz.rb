@@ -1,8 +1,8 @@
 class Ainz < Formula
   desc "Terminal-native agent harness and session multiplexer"
   homepage "https://wess.io/ainz/"
-  url "https://github.com/wess/ainz/releases/download/v0.18.2/ainz-0.18.2-aarch64-apple-darwin.tar.gz"
-  sha256 "58e1ec0fba6f566d8e1bb0b3f4be9484d0dde35f8f07065becd5d186b27ab679"
+  url "https://github.com/wess/ainz/releases/download/v0.19.0/ainz-0.19.0-aarch64-apple-darwin.tar.gz"
+  sha256 "ea8887eea4ec642d31b2b60d7507d09842c23458298074fc6ac8eb7a1f205aa2"
   license "MIT"
 
   depends_on "ripgrep"
@@ -13,12 +13,12 @@ class Ainz < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/wess/ainz/releases/download/v0.18.2/ainz-0.18.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f648cd4adf8d24a778cd64a8a5c790e137d3c15c3b9ea335af397faf6814a6ec"
+      url "https://github.com/wess/ainz/releases/download/v0.19.0/ainz-0.19.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "6288425cdfc078d6003a48fe870a96514eb49d51de0bfe59962e75ff763c1779"
     end
     on_intel do
-      url "https://github.com/wess/ainz/releases/download/v0.18.2/ainz-0.18.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9e1f0dd65fb661a2b0dee0968f66c71aaf6288f3ee8f88506ccd246ec4bbff44"
+      url "https://github.com/wess/ainz/releases/download/v0.19.0/ainz-0.19.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2f2586bb58c4b7f76297f286385969a165aa2393a25cefabb1dd1e05e000e3ab"
     end
   end
 
