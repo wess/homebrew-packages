@@ -1,6 +1,6 @@
 cask "synapse" do
-  version "1.19.3"
-  sha256 "2be41c0d67d096485d66d66dd9dfa2fa73d6ecad8f3ca9766dba9e785a271625"
+  version "1.22.0"
+  sha256 "fa14b19036c3f74602f843515e3d395fb21484e3b65b1cc7d2e01f727843cd8f"
 
   url "https://github.com/wess/synapse/releases/download/v#{version}/synapse.zip"
   name "Synapse"
